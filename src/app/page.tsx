@@ -7,6 +7,12 @@ const mailNote = encodeURIComponent("Mail from DNRatthee Website");
 const mailto = `mailto:${email}?subject=${mailNote}&body=${mailNote}`;
 const github = "https://github.com/dnratthee";
 
+// The site first went up in 2024. The end year is filled in at build time.
+const firstYear = 2024;
+const thisYear = new Date().getFullYear();
+const copyrightYears =
+  thisYear > firstYear ? `${firstYear}–${thisYear}` : `${firstYear}`;
+
 // Ordered from what a visitor sees down to how it all gets shipped.
 const stack = [
   {
@@ -166,7 +172,7 @@ export default function Home() {
               ))}
             </ul>
             <p className="footer__fine">
-              <span>&copy; 2024 DNRatthee</span>
+              <span>&copy; {copyrightYears} DNRatthee</span>
               <a
                 href="https://www.flaticon.com/free-icons/letter-d"
                 title="letter d icons"
