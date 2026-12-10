@@ -1,10 +1,19 @@
-import type { Metadata } from "next";
-import { Sarabun } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Fahkwang, Sarabun } from "next/font/google";
 import "./globals.css";
 
-const inter = Sarabun({
-  subsets: ["latin", "thai"],
-  weight: ["300", "400", "700"],
+// `subsets` only picks which files are preloaded. The Thai glyphs of both
+// families are still bundled and load on demand as soon as Thai text appears.
+const display = Fahkwang({
+  subsets: ["latin"],
+  weight: ["500", "700"],
+  variable: "--font-display",
+});
+
+const body = Sarabun({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-body",
 });
 
 export const metadata: Metadata = {
@@ -25,14 +34,18 @@ export const metadata: Metadata = {
   icons: ["favicon.ico"],
 };
 
+export const viewport: Viewport = {
+  themeColor: "#00cc99",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={inter.className + ` h-full`}>{children}</body>
+    <html lang="en" className={`${display.variable} ${body.variable}`}>
+      <body className="bg-ground font-body text-ink">{children}</body>
     </html>
   );
 }
