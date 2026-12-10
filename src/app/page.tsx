@@ -21,7 +21,10 @@ const stack = [
   },
   { layer: "On the server", tools: ["Node.js", "PHP", "Python"] },
   { layer: "In the database", tools: ["PostgreSQL", "Microsoft SQL Server"] },
-  { layer: "In deployment", tools: ["Docker", "CI/CD"] },
+  {
+    layer: "In deployment",
+    tools: ["Docker", "GitHub Actions", "GitLab CI"],
+  },
 ];
 
 const sections = [
@@ -172,13 +175,7 @@ export default function Home() {
               ))}
             </ul>
             <p className="footer__fine">
-              <span>&copy; {copyrightYears} DNRatthee</span>
-              <a
-                href="https://www.flaticon.com/free-icons/letter-d"
-                title="letter d icons"
-              >
-                Letter d icons created by yukyik - Flaticon
-              </a>
+              &copy; {copyrightYears} DNRatthee
             </p>
           </div>
         </div>

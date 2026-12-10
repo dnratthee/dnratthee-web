@@ -146,8 +146,7 @@ h2 {
 
 .masthead__links a:hover,
 .footer__links a:hover,
-.iconlink:hover,
-.footer__fine a:hover {
+.iconlink:hover {
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: 0.25em;
@@ -445,9 +444,6 @@ h2 {
 }
 
 .footer__fine {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 1.5rem;
   flex-basis: 100%;
   font-size: 0.875rem;
   color: #a3c4ba;
