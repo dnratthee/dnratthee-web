@@ -382,12 +382,23 @@ h2 {
 }
 
 .stack__tools {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 2rem;
   font-size: clamp(1.5rem, 3.2vw, 2.25rem);
   font-weight: 500;
-  line-height: 1.25;
+  line-height: 1.35;
+  /* When a layer needs two lines, split it evenly rather than orphan a name. */
+  text-wrap: balance;
+}
+
+/* Names sit inline with a plain space between them, so the gap is the word
+   space and disappears at the end of a line. */
+.stack__tools {
+  word-spacing: 0.8em;
+}
+
+.stack__tools li {
+  display: inline;
+  white-space: nowrap;
+  word-spacing: normal;
 }
 
 /* Contact and footer: the bottom of the stack ---------------------------- */

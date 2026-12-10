@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -10,10 +11,10 @@ const github = "https://github.com/dnratthee";
 const stack = [
   {
     layer: "In the browser",
-    tools: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js"],
+    tools: ["HTML", "CSS", "JavaScript", "TypeScript", "React"],
   },
-  { layer: "On the server", tools: ["Node.js", "PHP"] },
-  { layer: "In the database", tools: ["MySQL", "PostgreSQL", "MongoDB"] },
+  { layer: "On the server", tools: ["Node.js", "PHP", "Python"] },
+  { layer: "In the database", tools: ["PostgreSQL", "Microsoft SQL Server"] },
   { layer: "In containers", tools: ["Docker"] },
 ];
 
@@ -122,7 +123,9 @@ export default function Home() {
                   <h3>{layer}</h3>
                   <ul className="stack__tools">
                     {tools.map((tool) => (
-                      <li key={tool}>{tool}</li>
+                      <Fragment key={tool}>
+                        <li>{tool}</li>{" "}
+                      </Fragment>
                     ))}
                   </ul>
                 </div>
