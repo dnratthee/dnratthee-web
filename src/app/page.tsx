@@ -1,5 +1,4 @@
 import { Fragment } from "react";
-import Image from "next/image";
 import Link from "next/link";
 
 const email = "info@dnratthee.me";
@@ -76,27 +75,20 @@ export default function Home() {
             <div className="hero__frame">
               <div className="hero__stage">
                 <p className="hero__hello">Hello, I&apos;m</p>
-                <Image
-                  className="hero__portrait"
-                  src="/images/DNR-portrait.webp"
-                  alt="Ratthee smiling, in a cream shirt"
-                  width={687}
-                  height={916}
-                  priority
-                  unoptimized
-                />
                 <h1 className="hero__name">
                   <span>Ratthee</span> <span>Jarathbenjawong</span>
                 </h1>
-                <p className="hero__role">Full stack developer</p>
-                <div className="hero__actions">
-                  <a className="button" href={mailto}>
-                    Email me
-                  </a>
-                  <a className="iconlink" href={github}>
-                    <GitHubMark />
-                    GitHub
-                  </a>
+                <div className="hero__line">
+                  <p className="hero__role">Full stack developer</p>
+                  <div className="hero__actions">
+                    <a className="button" href={mailto}>
+                      Email me
+                    </a>
+                    <a className="iconlink" href={github}>
+                      <GitHubMark />
+                      GitHub
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
