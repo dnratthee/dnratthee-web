@@ -7,7 +7,7 @@ const mailNote = encodeURIComponent("Mail from DNRatthee Website");
 const mailto = `mailto:${email}?subject=${mailNote}&body=${mailNote}`;
 const github = "https://github.com/dnratthee";
 
-// Ordered from what a visitor sees down to what it all runs on.
+// Ordered from what a visitor sees down to how it all gets shipped.
 const stack = [
   {
     layer: "In the browser",
@@ -15,7 +15,7 @@ const stack = [
   },
   { layer: "On the server", tools: ["Node.js", "PHP", "Python"] },
   { layer: "In the database", tools: ["PostgreSQL", "Microsoft SQL Server"] },
-  { layer: "In containers", tools: ["Docker"] },
+  { layer: "In deployment", tools: ["Docker", "CI/CD"] },
 ];
 
 const sections = [
@@ -112,8 +112,8 @@ export default function Home() {
           <div className="wrap rail skills__head">
             <h2>Skills</h2>
             <p className="skills__note">
-              The stack I work with, from what you see on screen down to what
-              it runs on.
+              The stack I work with, from what you see on screen down to how
+              it ships.
             </p>
           </div>
           <ol className="stack">
